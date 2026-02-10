@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basic Electronics 101 | Applications</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="content-frame">
+  <main class="content-wrapper">
+    <header class="page-header">
+      <h1>Applications</h1>
+      <p class="subtitle">Where basic electronics shows up in real devices and beginner projects.</p>
+      <div class="header-divider"></div>
+    </header>
+
+        <!-- Interactive Simulator Section -->
+    <section>
+        <h2><i class="fas fa-microchip"></i> Interactive Series Ohm's Law Simulator</h2>
+        <p>Test the relationship between Voltage and Resistance to see the resulting Current flow.</p>
+        
+        <div class="simulator-card">
+            <div class="sim-grid">
+                <div class="sim-field">
+                    <label for="sim-v">Voltage (Volts)</label>
+                    <input type="number" id="sim-v" class="sim-input" value="5" step="0.1">
+                </div>
+                <div class="sim-field">
+                    <label for="sim-r">Resistance (Ohms Ω)</label>
+                    <input type="number" id="sim-r" class="sim-input" value="220" step="1">
+                </div>
+            </div>
+            <div id="sim-result">
+                <!-- Result populated by simulator.js -->
+                Waiting for input...
+            </div>
+        </div>
+    <section>
+      <h2><i class="fas fa-lightbulb"></i> Practical Examples</h2>
+      <ul style="list-style-position: inside; line-height: 1.8; font-size: 1.1rem;">
+        <li><strong>LED indicators:</strong> choosing a resistor to limit current.</li>
+        <li><strong>Sensor reading:</strong> dividers convert resistance to measurable voltages.</li>
+        <li><strong>Filtering noise:</strong> capacitors smooth power rails for stability.</li>
+        <li><strong>Switching loads:</strong> transistors control motors with small signals.</li>
+      </ul>
+    </section>
+    <section>
+      <h2><i class="fas fa-lightbulb"></i> Practical Examples</h2>
+      <ul style="list-style-position: inside; line-height: 1.8; font-size: 1.1rem;">
+        <li><strong>LED indicators:</strong> choosing a resistor to limit current.</li>
+        <li><strong>Sensor reading:</strong> dividers convert resistance to measurable voltages.</li>
+        <li><strong>Filtering noise:</strong> capacitors smooth power rails for stability.</li>
+        <li><strong>Switching loads:</strong> transistors control motors with small signals.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><i class="fas fa-tasks"></i> Common Builds</h2>
+      <div class="table-wrap" role="region" aria-label="Applications table">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Build / System</th>
+              <th scope="col">Main Components</th>
+              <th scope="col">Key Concept</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>LED indicator</strong></td>
+              <td>LED, resistor</td>
+              <td>Ohm's Law protection</td>
+            </tr>
+            <tr>
+              <td><strong>Light sensor</strong></td>
+              <td>LDR, resistor</td>
+              <td>Voltage divider</td>
+            </tr>
+            <tr>
+              <td><strong>Motor control</strong></td>
+              <td>Transistor, diode</td>
+              <td>Switching + protection</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2><i class="fas fa-calculator"></i> Mini Case: Choosing an LED Resistor</h2>
+      <ol style="list-style-position: inside; line-height: 1.8;">
+        <li>Supply voltage (e.g., 5V).</li>
+        <li>LED forward voltage (e.g., 2V).</li>
+        <li>Target current (e.g., 20 mA).</li>
+        <li>Compute: <strong>R = (Vsupply − Vled) / I</strong>.</li>
+      </ol>
+      <p class="note">
+        <strong>Pro Tip:</strong> This logic is used in almost all electronics, from microwaves to space satellites!
+      </p>
+    </section>
+
+    <footer class="page-footer">
+      <p>Group 1 (De Jesus, Napiza, Rosario, Tababa) certify that no AI tools were used in the design, coding, debugging, or writing of this project.</p>
+      <img src="images/signatures.png" alt="Signatures of Group 1 members" />
+    </footer>
+  </main>
+  <script src="simulator.js"></script>
+</body>
+</html>

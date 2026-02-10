@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="content-frame">
+    <main class="content-wrapper">
+        <header class="page-header">
+            <h1>Formulas</h1>
+            <p class="subtitle">The most-used equations in basic circuit analysis.</p>
+        </header>
+
+        <div class="hero">
+            <i class="fas fa-calculator"></i>
+            <h3>The Fundamental Relationship</h3>
+            <p><strong>V = I × R</strong></p>
+            <p><small>Ohm's Law links voltage, current, and resistance.</small></p>
+        </div>
+
+        <section>
+            <h2>Essential Equations</h2>
+            <figure class="hero centered-figure">
+              <img src="images/ohms_law_triangle.svg" alt="Ohm's Law triangle showing V, I, and R" />
+              <figcaption>Ohm's-law-triangle.svg by MikeRun, CC BY-SA 4.0 via Wikimedia Commons.</figcaption>
+              <figcaption>Source: https://commons.wikimedia.org/wiki/File:Ohm%27s-law-triangle.svg</figcaption>
+            </figure>
+             <div class="table-wrap" role="region" aria-label="Formula Table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Finding...</th>
+                            <th>Formula</th>
+                            <th>Units</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Voltage (V)</strong></td>
+                            <td>V = I × R</td>
+                            <td>Volts (V)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Current (I)</strong></td>
+                            <td>I = V / R</td>
+                            <td>Amperes (A)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resistance (R)</strong></td>
+                            <td>R = V / I</td>
+                            <td>Ohms (Ω)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Power (P)</strong></td>
+                            <td>P = V × I</td>
+                            <td>Watts (W)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Series vs. Parallel Resistance</h2>
+            <figure class="hero centered-figure">
+              <img src="images/series_parallel.svg" alt="Diagram comparing series and parallel circuits" />
+              <figcaption>Series and parallel circuits.svg by Xyzzy n, CC BY-SA 3.0 via Wikimedia Commons.</figcaption>
+              <figcaption>Source: https://commons.wikimedia.org/wiki/File:Series_and_parallel_circuits.svg</figcaption>
+            </figure>
+            <ul>
+                <li><strong>Series:</strong> Current is the same; voltages add up ($R_{total} = R_1 + R_2 + ...$).</li>
+                <li><strong>Parallel:</strong> Voltage is the same; currents add up ($1/R_{total} = 1/R_1 + 1/R_2 + ...$).</li>
+            </ul>
+        </section>
+
+        <!-- Integrated Calculator Section -->
+        <section class="calculator-container">
+            <h2><i class="fas fa-microchip"></i> Resistor Value Calculator</h2>
+            <p>Select the number of bands and their colors to determine the resistance value.</p>
+            
+            <div class="calc-controls">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="setBands(4)">4 Bands</button>
+                    <button class="tab-btn" onclick="setBands(5)">5 Bands</button>
+                    <button class="tab-btn" onclick="setBands(6)">6 Bands</button>
+                </div>
+
+                <div class="resistor-visual">
+                    <svg width="100%" height="120" viewBox="0 0 300 120">
+                        <!-- Leads -->
+                        <rect x="0" y="55" width="300" height="10" fill="#ccc" />
+                        <!-- Resistor Body -->
+                        <rect x="50" y="30" width="200" height="60" rx="15" fill="#d1b48c" stroke="#b89a74" stroke-width="2" />
+                        <!-- Bands (Dynamic Fill via JS) -->
+                        <rect id="band1-rect" x="75" y="30" width="12" height="60" fill="transparent" />
+                        <rect id="band2-rect" x="105" y="30" width="12" height="60" fill="transparent" />
+                        <rect id="band3-rect" x="135" y="30" width="12" height="60" fill="transparent" />
+                        <rect id="band4-rect" x="165" y="30" width="12" height="60" fill="transparent" />
+                        <rect id="band5-rect" x="195" y="30" width="12" height="60" fill="transparent" />
+                        <rect id="band6-rect" x="225" y="30" width="12" height="60" fill="transparent" />
+                    </svg>
+                </div>
+
+                <div id="selectors-container" class="selectors-grid">
+                    <!-- Dropdowns are generated here by resistor.js -->
+                </div>
+
+                <div class="result-card">
+                    <h3 id="total-resistance">0 Ω</h3>
+                    <p id="tolerance-value">Select colors to start</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <p>Group 1 (De Jesus, Napiza, Rosario, Tababa) certify that no AI tools were used in the design, coding, debugging, or writing of this project.</p>
+            <img src="images/signatures.png" alt="Signatures of Group 1 members" />
+        </footer>
+    </main>
+
+    <!-- Script at the end of body -->
+    <script src="resistor.js"></script>
+</body>
+</html>
